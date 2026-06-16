@@ -1,0 +1,110 @@
+/* ========================================== */
+/* 1. 全域與通用基礎設定                      */
+/* ========================================== */
+body {
+    font-family: 'Helvetica Neue', Arial, "微軟正黑體", sans-serif;
+    color: #333333;
+    background-color: #fafafa;
+    line-height: 1.6;
+}
+
+/* 頁面頂部彩色 Banner 客製化 */
+.custom-page-header {
+    padding: 60px 0;
+    box-shadow: inset 0 -5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* 通用過渡效果，用於所有 Hover 動畫 */
+.custom-btn, .custom-card, .nav-link, .accordion-button {
+    transition: all 0.3s ease-in-out !important;
+}
+
+/* ========================================== */
+/* 2. 首頁專屬客製化 (Hero Section)           */
+/* ========================================== */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('../images/hero-bg.jpg') no-repeat center center/cover;
+    height: 70vh;
+    min-height: 400px;
+}
+
+.shadow-text {
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+#heroCarousel img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* ========================================== */
+/* 3. 卡片、陰影、邊框與 Hover 效果客製化       */
+/* ========================================== */
+.custom-card {
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+/* 卡片滑過時會微微浮起、變深陰影 (符合Hover效果) */
+.custom-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* 按鈕滑過效果 */
+.custom-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================== */
+/* 4. 關於我分頁專屬：大頭照客製化             */
+/* ========================================== */
+.custom-profile-img {
+    border: 6px solid #ffffff;
+    max-width: 250px;
+    transition: transform 0.5s ease;
+}
+
+.custom-profile-img:hover {
+    transform: rotate(5deg) scale(1.05); /* 滑過時照片會轉動放大 */
+}
+
+/* ========================================== */
+/* 5. 導覽列與進度條客製化                     */
+/* ========================================== */
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important; /* 導覽列字體滑過變黃色 */
+}
+
+.progress {
+    border-radius: 10px;
+    background-color: #e9ecef;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================== */
+/* 6. 響應式斷點微調 (RWD 規範驗證)             */
+/* ========================================== */
+@media (max-width: 991px) {
+    .custom-page-header {
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    #heroCarousel img {
+        height: 250px;
+    }
+    body {
+        font-size: 15px; /* 手機板字體稍微縮小 */
+    }
+    .custom-profile-img {
+        max-width: 180px;
+    }
+}

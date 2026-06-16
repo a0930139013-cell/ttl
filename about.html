@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於我 - 黃承翰的個人網站</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"></a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">關於我</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">作品集</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skills.html">技能介紹</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">聯絡我</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-primary text-white text-center py-5 mb-5 custom-page-header">
+        <div class="container">
+            <h1 class="fw-bold display-4 shadow-text">關於我</h1>
+            <p class="lead mb-0 fs-5 opacity-75"></p>
+        </div>
+    </div>
+
+    <main class="container mb-5">
+        <div class="row align-items-center">
+            
+            <div class="col-12 col-md-4 text-center mb-4 mb-md-0">
+                <div class="p-2 bg-white shadow-lg rounded-circle d-inline-block">
+                    <img src="img/home_banner_cat.jpg" class="img-fluid rounded-circle custom-profile-img" alt="黃承翰個人照" style="width: 250px; height: 250px; object-fit: cover;">
+                </div>
+            </div>
+            
+            <div class="col-12 col-md-8">
+                <div class="accordion shadow-sm custom-accordion" id="aboutAccordion">
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button fw-bold fs-5 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                                🧑‍💻 自我介紹 (About Me)
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#aboutAccordion">
+                            <div class="accordion-body lh-lg text-secondary">
+                                我是 <strong>黃承翰</strong>。目前就讀於<strong>亞東科技大學資訊管理系</strong>。我畢業於淡水商工。
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed fw-bold fs-5 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false">
+                                🌟 個人特質 (Personality)
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+                            <div class="accordion-body lh-lg text-secondary">
+                                <ul class="mb-0 ps-3">
+                                    <li class="mb-2"><strong>細心專注：</strong> 在任何方面都很細心。</li>
+                                    <li class="mb-2"><strong>善於解決問題：面對困難會勇敢解決問題。</strong> 
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed fw-bold fs-5 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false">
+                                🎨 興趣專長 (Interests)
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+                            <div class="accordion-body lh-lg text-secondary">
+                                我的興趣是打棒球，這也是我的專長。
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed fw-bold fs-5 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false">
+                                🎓 學習經歷 (Experience)
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+                            <div class="accordion-body lh-lg text-secondary">
+                                <div class="timeline-item mb-3">
+                                    <span class="badge bg-primary me-2"></span>
+                                    <strong>高職資訊科</strong>
+                                    <p class="text-muted small mb-0 ps-4"></p>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+  
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
